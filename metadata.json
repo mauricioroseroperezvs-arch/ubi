@@ -1,0 +1,5 @@
+{
+  "name": "UbiPay Digital Wallet",
+  "description": "A simulated digital wallet application, inspired by Nubank, for managing finances, making transfers, and exploring dynamic investment options. All data is persisted locally.",
+  "requestFramePermissions": []
+}
